@@ -1,0 +1,1 @@
+* By default, indoor maps (cities, towns, etc) are disabled. Enable them by executing: `tog map inside`. View the map by executing `look` command.
